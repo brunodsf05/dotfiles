@@ -23,7 +23,6 @@ if status is-interactive
 
     # --- Commnads --- #
     # Navigation
-    abbr cd z
     abbr zz fzf-cd-widget
     # Clipboard
     abbr cbc "wl-copy <"
