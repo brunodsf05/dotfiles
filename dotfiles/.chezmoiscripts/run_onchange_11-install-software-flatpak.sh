@@ -12,9 +12,9 @@ to_install=(
     "org.prismlauncher.PrismLauncher"
     # --- Tools --- #
     "ai.lmstudio.lm-studio"
+    "com.google.Chrome"
     "flathub org.localsend.localsend_app"
     "io.gitlab.theevilskeleton.Upscaler"
-    "org.chromium.Chromium"
     "org.keepassxc.KeePassXC"
     "org.mozilla.firefox"
     "org.onlyoffice.desktopeditors"
