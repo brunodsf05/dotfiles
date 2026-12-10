@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+{{ if ne .chezmoi.hostname "devbox" }}
+
 to_install=(
     # --- Development --- #
     "io.github.MakovWait.Godots"
@@ -24,3 +26,5 @@ to_install=(
 bash $CHEZMOI_SOURCE_DIR/.chezmoiscripts/.run-in-terminal.sh <<EOF
 flatpak install -y flathub ${to_install[*]}
 EOF
+
+{{ end }}

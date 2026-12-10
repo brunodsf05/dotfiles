@@ -2,7 +2,7 @@
 
 set -e
 
-{{ if eq .chezmoi.osRelease.id "fedora" }}
+{{ if and (eq .chezmoi.osRelease.id "fedora") (ne .chezmoi.hostname "devbox") }}
 
 # --- General --- #
 echo "Making DNF faster... (/etc/dnf/dnf.conf)"
@@ -22,7 +22,7 @@ sudo dnf install -y \
 echo "Disabling fedora's flatpak repo..."
 flatpak remotes | grep "fedora" && sudo flatpak remote-modify --disable fedora
 
-{{ end }}
-
 echo "Adding flathub's flatpak repo..."
 flatpak remotes | grep "fedora" || sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+{{ end }}

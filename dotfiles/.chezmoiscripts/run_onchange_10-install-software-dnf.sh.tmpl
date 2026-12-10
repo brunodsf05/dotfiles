@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-{{ if eq .chezmoi.osRelease.id "fedora" }}
+{{ if and (eq .chezmoi.osRelease.id "fedora") (ne .chezmoi.hostname "devbox") }}
 
 to_install=(
     # --- Art --- #
