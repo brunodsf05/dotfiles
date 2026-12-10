@@ -8,7 +8,6 @@ mouse-scroll-multiplier = 1
 font-family = "MonaspiceAr Nerd Font Mono"
 font-family-italic = "MonaspiceRn Nerd Font Mono"
 font-family-bold-italic = "MonaspiceRn Nerd Font Mono"
-font-feature = ss01,ss02,ss03,ss04,ss05,ss06,ss09,ss10,dlig,calt,liga
 
 background = #000000
 foreground = #b2b2b2
