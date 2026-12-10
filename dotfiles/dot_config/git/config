@@ -1,0 +1,9 @@
+[user]
+    name = brunodsf05
+    email = brunodsf05.dev@gmail.com
+[init]
+    defaultBranch = main
+[alias]
+    authors = shortlog -s -n -e
+[core]
+    editor = micro
