@@ -13,7 +13,7 @@ to_install=(
     # --- Tools --- #
     "ai.lmstudio.lm-studio"
     "com.google.Chrome"
-    "flathub org.localsend.localsend_app"
+    "org.localsend.localsend_app"
     "io.gitlab.theevilskeleton.Upscaler"
     "org.keepassxc.KeePassXC"
     "org.mozilla.firefox"
