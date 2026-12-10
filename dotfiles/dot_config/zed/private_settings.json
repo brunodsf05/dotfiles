@@ -36,18 +36,6 @@
     },
     "show_count_badge": false,
     "font_family": "MonaspiceAr Nerd Font Mono",
-    "font_features": {
-      "calt": true,
-      "liga": true,
-      "ss01": true,
-      "ss02": true,
-      "ss03": true,
-      "ss04": true,
-      "ss05": true,
-      "ss06": true,
-      "ss09": true,
-      "ss10": true,
-    },
   },
 
   // Editor style
