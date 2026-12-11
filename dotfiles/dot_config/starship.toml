@@ -1,6 +1,41 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+format = """
+$hostname:$directory$git_branch$git_status$cmd_duration$line_break\
+$character"""
+
 [character]
 success_symbol = '[](bold green)' # nf-fa-caret_right
 error_symbol = '[](bold red)' # nf-fa-xmark
 
 [mise]
 disabled = false
+
+[hostname]
+ssh_only = false
+format = '[$hostname]($style)'
+style = 'bright-purple'
+
+[directory]
+format = '[$path]($style) '
+style = 'cyan'
+truncation_length = 1
+truncation_symbol = ''
+truncate_to_repo = false
+fish_style_pwd_dir_length = 1
+
+[git_branch]
+format = '[$branch]($style)'
+style = 'yellow'
+
+[git_status]
+format = '([$all_status$ahead_behind]($style) )'
+style = 'bright-red'
+
+[cmd_duration]
+min_time = 10_000
+show_milliseconds = true
+format = '[$duration]($style)'
+style = 'bright-black'
