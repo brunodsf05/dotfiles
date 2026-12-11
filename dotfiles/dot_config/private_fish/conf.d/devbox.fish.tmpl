@@ -1,0 +1,48 @@
+if not status is-interactive
+    return
+end
+
+function devbox -d 'Development container'
+    set -l ini "{{ .chezmoi.sourceDir }}/distrobox/devbox.ini"
+
+    switch "$argv[1]"
+        case ''
+            if test (hostname) = 'devbox'
+                return 0
+            end
+
+            distrobox enter devbox
+
+        case help
+            echo 'Usage: devbox [command]'
+            echo ''
+            echo '  create   Create container'
+            echo '  stop     Stop container'
+            echo '  rm       Remove container'
+            echo '  ini      Show INI file path'
+            echo '  help     Show help'
+
+        case create
+            distrobox assemble create --file "$ini" $argv[2..-1]
+
+        case stop
+            distrobox stop devbox
+
+        case rm
+            distrobox rm devbox
+
+        case ini
+            echo "$ini"
+
+        case '*'
+            echo "Unknown command: $argv[1]" >&2
+            return 1
+    end
+end
+
+complete -c devbox -f
+complete -c devbox -a create -d 'Create container'
+complete -c devbox -a stop -d 'Stop container'
+complete -c devbox -a rm -d 'Remove container'
+complete -c devbox -a ini -d 'Show INI file path'
+complete -c devbox -a help -d 'Show help'
